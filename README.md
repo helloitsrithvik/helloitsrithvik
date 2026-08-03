@@ -22,13 +22,13 @@ The project included:
 
 **Technologies:** Kali Linux, Windows Server 2019, Hydra, Windows Event Logs, MITRE ATT&CK
 
-[Read the writeup on Medium](https://medium.com/@HeyitsTeapot) · [View the repo](#)
+[Read the writeup on Medium](https://medium.com/@HeyitsTeapot/what-does-a-brute-force-attack-actually-look-like-in-windows-logs-soc-home-lab-6ec6273c76f8)
 
 ## Other Projects
 
-- 🔍 **[Web Vulnerability Scanner](#)** — Python + Streamlit tool detecting XSS and SQL Injection across 100+ live and archived URLs, with subdomain enumeration, payload injection, and a threaded crawling engine that improved scan efficiency by 45%.
+- 🔍 **[Web Vulnerability Scanner](https://github.com/helloitsrithvik/web-vuln-scanner)** — Python + Streamlit tool detecting XSS and SQL Injection across 100+ live and archived URLs, with subdomain enumeration, payload injection, and a threaded crawling engine that improved scan efficiency by 45%.
 - 🛡️ **Malware Detection using SHA-256** — File integrity verification tool using SHA-256 hashing and heuristic analysis; scanned 500+ files at 98% detection accuracy, improving scan efficiency by 30%.
-- 📊 **[Splunk Dashboard](#)** — SIEM dashboards with 10+ SPL queries for log analysis and anomaly detection.
+- 📊 **[Splunk Dashboard](https://github.com/helloitsrithvik/Splunk-log-analysis-dashboard)** — SIEM dashboards with 10+ SPL queries for log analysis and anomaly detection.
 
 ## Currently Working On
 
@@ -81,6 +81,6 @@ Conducted a 1-week cybersecurity training program for 40+ faculty members, cover
 
 ## Contact
 
-- [LinkedIn](#)
+- [LinkedIn](https://linkedin.com/in/rithvik-madupoju)
 - [Medium](https://medium.com/@HeyitsTeapot)
-- Email: rithvik.contact@gmail.com
+- [Email](mailto:rithvik.contact@gmail.com)
