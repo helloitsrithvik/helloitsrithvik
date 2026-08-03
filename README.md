@@ -64,9 +64,7 @@ The project included:
 
 ## Education
 
-- **B.Tech in Computer Science Engineering (Cybersecurity)** — Pallavi Engineering College, Hyderabad (2021 – 2025)
-- **Intermediate** — Narayana Junior College, Hyderabad (2020 – 2021)
-
+- **B.Tech in Computer Science Engineering (Cybersecurity)** (2021 – 2025)
 ## Experience
 
 **Trainer — Faculty Development Program**, TriArmour AI (December 2025)
