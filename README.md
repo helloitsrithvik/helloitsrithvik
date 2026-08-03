@@ -1,35 +1,86 @@
-# Hey, I'm Rithvik 👋
+# Rithvik Madupoju
 
-Cybersecurity fresher who builds things, breaks things, and documents everything.
+Cybersecurity fresher focused on both sides of security — detecting real attacks in SOC environments and understanding how those attacks work from the offensive side.
 
-I'm focused on both sides of security — detecting real attacks in SOC environments 
-and understanding how those attacks work from the offensive side.
+I build hands-on labs, break things in controlled environments, and document everything so the investigation process is as valuable as the finding itself.
 
-## 🛡️ What I Do
-- **Blue Team** — SIEM (Splunk), log analysis, alert triage, Windows Event log investigation
-- **Red Team** — Nmap, Burp Suite, Metasploit, Hydra, CTF challenges
-- **Build** — Python tools for vulnerability scanning and malware detection
+Actively looking for entry-level **SOC Analyst / Security Analyst** roles. Open to internships, collaborations, and freelance security projects.
 
-## 🔧 Tools & Tech
-`Splunk` `Wireshark` `Nmap` `Burp Suite` `Metasploit` `Python` `Bash` `Kali Linux`  
-`MITRE ATT&CK` `OWASP Top 10` `NIST`
+## Featured Project
 
-## 📌 Featured Projects
-- 🔴 **[SOC Home Lab]** — Simulated RDP brute force attack, investigated Windows Security 
-   logs, mapped findings to MITRE ATT&CK T1110.001
-- 🔍 **[Web Vuln Scanner](https://github.com/helloitsrithvik/web-vuln-scanner)** — Python + 
-   Streamlit tool to detect XSS & SQLi across 100+ URLs with threaded scanning
-- 📊 **[Splunk Dashboard](https://github.com/helloitsrithvik/Splunk-log-analysis-dashboard)** — 
-   SIEM dashboards with 10+ SPL queries for log analysis and anomaly detection
+### SOC Home Lab — RDP Brute Force Detection & Investigation
 
-## 📝 I Write Too
-I document my labs, CTF walkthroughs, and security research on Medium.  
-👉 [medium.com/@HeyitsTeapot](https://medium.com/@HeyitsTeapot)
+Built an isolated 2-VM lab simulating a real SOC attack-defend scenario, with Kali Linux as the attacker and Windows Server 2019 as the target endpoint.
 
-## 📫 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/rithvik-madupoju)
-[![Medium](https://img.shields.io/badge/Medium-black?style=flat&logo=medium)](https://medium.com/@HeyitsTeapot)
+The project included:
 
----
-🔍 Actively looking for entry-level SOC Analyst / Security roles.  
-Open to internships, collaborations, and freelance security projects.
+- Simulating an RDP brute force attack using Hydra
+- Investigating Windows Security logs and correlating Event IDs 4625 / 4624 / 4672
+- Confirming credential attack behavior from log evidence
+- Mapping findings to MITRE ATT&CK **T1110.001** (Brute Force: Password Guessing) under Credential Access
+- Documenting the full investigation workflow in a published technical writeup
+
+**Technologies:** Kali Linux, Windows Server 2019, Hydra, Windows Event Logs, MITRE ATT&CK
+
+[Read the writeup on Medium](https://medium.com/@HeyitsTeapot) · [View the repo](#)
+
+## Other Projects
+
+- 🔍 **[Web Vulnerability Scanner](#)** — Python + Streamlit tool detecting XSS and SQL Injection across 100+ live and archived URLs, with subdomain enumeration, payload injection, and a threaded crawling engine that improved scan efficiency by 45%.
+- 🛡️ **Malware Detection using SHA-256** — File integrity verification tool using SHA-256 hashing and heuristic analysis; scanned 500+ files at 98% detection accuracy, improving scan efficiency by 30%.
+- 📊 **[Splunk Dashboard](#)** — SIEM dashboards with 10+ SPL queries for log analysis and anomaly detection.
+
+## Currently Working On
+
+- Preparing for the **Microsoft SC-200: Security Operations Analyst** certification
+- Solving CTF-style challenges on TryHackMe and Hack The Box
+- Publishing lab walkthroughs and security research on Medium
+- Expanding the SOC Home Lab with additional attack scenarios and detection rules
+
+## Technical Skills
+
+### Security Operations
+
+- SIEM (Splunk)
+- Microsoft Sentinel
+- Log analysis and alert triage
+- Windows Event Log investigation
+- Firewalls
+- MITRE ATT&CK, OWASP Top 10, NIST
+
+### Offensive Security
+
+- Nmap
+- Burp Suite
+- Metasploit
+- Hydra
+- Wireshark
+
+### Systems and Scripting
+
+- Kali Linux, Windows
+- Python, Bash
+- TCP/IP, RDP, DNS, HTTP/S, TCP & UDP
+
+## Education
+
+- **B.Tech in Computer Science Engineering (Cybersecurity)** — Pallavi Engineering College, Hyderabad (2021 – 2025)
+- **Intermediate** — Narayana Junior College, Hyderabad (2020 – 2021)
+
+## Experience
+
+**Trainer — Faculty Development Program**, TriArmour AI (December 2025)
+Conducted a 1-week cybersecurity training program for 40+ faculty members, covering offensive and defensive security with hands-on labs in Metasploitable, Nmap, Burp Suite, and Splunk.
+
+## Certifications
+
+- Microsoft SC-200: Security Operations Analyst — In progress
+- Google Cybersecurity Professional Certificate
+- Tata Group — Cybersecurity Analyst Job Simulation
+- Programming Essentials in Python
+
+## Contact
+
+- [LinkedIn](#)
+- [Medium](https://medium.com/@HeyitsTeapot)
+- Email: rithvik.contact@gmail.com
