@@ -32,7 +32,6 @@ The project included:
 
 ## Currently Working On
 
-- Preparing for the **Microsoft SC-200: Security Operations Analyst** certification
 - Solving CTF-style challenges on TryHackMe and Hack The Box
 - Publishing lab walkthroughs and security research on Medium
 - Expanding the SOC Home Lab with additional attack scenarios and detection rules
@@ -72,7 +71,7 @@ Conducted a 1-week cybersecurity training program for 40+ faculty members, cover
 
 ## Certifications
 
-- Microsoft SC-200: Security Operations Analyst — In progress
+- Microsoft SC-200: Security Operations Analyst 
 - Google Cybersecurity Professional Certificate
 - Tata Group — Cybersecurity Analyst Job Simulation
 - Programming Essentials in Python
